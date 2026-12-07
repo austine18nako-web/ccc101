@@ -1,2 +1,4 @@
-# ccc101
-CCC101 activities and laboratory works
+- Name: Eilselo Austine Aim C. Pondoc
+- Section: B182
+- Course Code: ccc101
+- Purpose: This repository contains my work for CCC101, including problem-solving activities documented with Git and GitHub.
