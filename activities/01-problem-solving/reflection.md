@@ -1,0 +1,1 @@
+For activity 1, I started by breaking the problem into smaller parts, writing out the pseudocode/flowchart, and then running calculations from the test cases to see if they're accurate, then I placed my files in the activity folder and then putting them on my github, it made it more organized, clean, and easy for me to manage.
